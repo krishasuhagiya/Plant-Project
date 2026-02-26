@@ -1,0 +1,121 @@
+/* PAGE */
+.feedback-page{
+  background:#f4f8f4;
+  min-height:100vh;
+  font-family:Segoe UI;
+}
+
+
+/* ===== NAVBAR (Dashboard Same) ===== */
+
+.new-navbar{
+  background:linear-gradient(135deg,#1b5e20,#4caf50);
+  padding:15px 40px;
+  color:white;
+  position:sticky;
+  top:0;
+}
+
+.nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.menu{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.menu li{
+  cursor:pointer;
+}
+
+.menu li.active{
+  border-bottom:2px solid white;
+}
+
+.cart-button{
+  background:white;
+  border:none;
+  padding:8px 18px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+
+/* ===== HEADER ===== */
+
+.feedback-header-new{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(#e8f5e9,#ffffff);
+}
+
+.feedback-header-new h1{
+  font-size:38px;
+}
+
+
+/* ===== FORM ===== */
+
+.feedback-container{
+  display:flex;
+  justify-content:center;
+  padding:40px;
+}
+
+.feedback-form-new{
+  width:450px;
+  background:white;
+  padding:35px;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,.1);
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.feedback-form-new input,
+.feedback-form-new select,
+.feedback-form-new textarea{
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+.feedback-form-new button{
+  background:#2e7d32;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.feedback-form-new button:hover{
+  background:#1b5e20;
+}
+
+.success-box{
+  background:#d4edda;
+  padding:10px;
+  border-radius:6px;
+}
+
+
+/* ===== FOOTER ===== */
+
+.new-footer{
+  text-align:center;
+  background:#1b5e20;
+  color:white;
+  padding:15px;
+  margin-top:40px;
+}

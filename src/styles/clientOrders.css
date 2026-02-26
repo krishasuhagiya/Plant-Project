@@ -1,0 +1,305 @@
+/* ================= PAGE ================= */
+
+.orders-page {
+  min-height: 100vh;
+  background: #f4f8f4;
+  font-family: "Segoe UI";
+}
+
+
+/* ================= NAVBAR ================= */
+
+.new-navbar {
+  background: linear-gradient(135deg,#1b5e20,#4caf50);
+  padding: 15px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+
+.menu{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.menu li{
+  cursor:pointer;
+  transition:.3s;
+}
+
+.menu li:hover{
+  color:#c8facc;
+}
+
+.menu .active{
+  border-bottom:2px solid white;
+}
+
+.cart-button{
+  background:white;
+  border:none;
+  padding:8px 18px;
+  border-radius:25px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+
+/* ================= HEADER ================= */
+
+.orders-header-new{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(#e8f5e9,#ffffff);
+}
+
+.orders-header-new h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+
+/* ================= FILTER ================= */
+
+.orders-wrapper{
+  padding:40px;
+}
+
+.orders-filter{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:30px;
+}
+
+.filter-btn{
+  padding:10px 22px;
+  border:none;
+  border-radius:25px;
+  background:#e0e0e0;
+  cursor:pointer;
+  font-weight:600;
+  transition:.3s;
+}
+
+.filter-btn:hover{
+  background:#c8e6c9;
+}
+
+.filter-btn.active{
+  background:#2e7d32;
+  color:white;
+}
+
+
+/* ================= ORDER GRID ================= */
+
+.orders-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:25px;
+}
+
+
+/* ================= ORDER CARD ================= */
+
+.order-card{
+  background:white;
+  border-radius:14px;
+  padding:22px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  cursor:pointer;
+  transition:all .35s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.order-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* top green line */
+.order-card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  height:5px;
+  width:100%;
+  background:#2e7d32;
+}
+
+/* Order ID */
+.order-card h3{
+  margin:0;
+  color:#333;
+}
+
+/* Date */
+.order-card p{
+  color:#888;
+  font-size:14px;
+  margin:6px 0 12px;
+}
+
+/* Amount */
+.order-card h4{
+  color:#2e7d32;
+  font-size:22px;
+  margin-top:12px;
+}
+
+
+/* ================= STATUS BADGE ================= */
+
+.order-status{
+  position:absolute;
+  right:20px;
+  top:20px;
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:600;
+}
+
+/* Status Colors */
+
+.status-pending{
+  background:#fff3cd;
+  color:#856404;
+}
+
+.status-processing{
+  background:#cce5ff;
+  color:#004085;
+}
+
+.status-shipped{
+  background:#d1ecf1;
+  color:#0c5460;
+}
+
+.status-delivered{
+  background:#d4edda;
+  color:#155724;
+}
+
+.status-cancelled{
+  background:#f8d7da;
+  color:#721c24;
+}
+
+
+/* ================= EMPTY ================= */
+
+.empty-state{
+  text-align:center;
+  padding:80px;
+}
+
+.empty-state h2{
+  margin-bottom:15px;
+}
+
+.empty-state button{
+  padding:12px 25px;
+  background:#2e7d32;
+  color:white;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+
+/* ================= MODAL ================= */
+
+.orders-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.modal-box{
+  background:white;
+  width:450px;
+  border-radius:15px;
+  padding:30px;
+  animation:popup .3s ease;
+}
+
+@keyframes popup{
+  from{
+    transform:scale(.8);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+.modal-item{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-bottom:1px solid #eee;
+}
+
+.cancel-btn{
+  margin-top:15px;
+  background:#e53935;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.close-btn{
+  margin-left:10px;
+  background:#ccc;
+  border:none;
+  padding:10px 18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+
+/* ================= FOOTER ================= */
+
+.new-footer{
+  text-align:center;
+  background:#1b5e20;
+  color:white;
+  padding:15px;
+  margin-top:50px;
+}
+
+
+/* ================= LOADING ================= */
+
+.orders-loading{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-size:20px;
+}
